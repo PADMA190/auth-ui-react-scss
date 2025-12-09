@@ -1,0 +1,66 @@
+.title {
+  text-align: center;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 13px;
+  color: #777;
+  margin-bottom: 20px;
+}
+
+.form {
+  .form-group {
+    margin-bottom: 18px;
+
+    label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 5px;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+  }
+
+  .terms {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    margin-bottom: 15px;
+  }
+
+  .submit-btn {
+    width: 100%;
+    background: #000;
+    color: white;
+    padding: 10px 0;
+    border-radius: 6px;
+    border: none;
+    font-weight: 600;
+
+    &:hover {
+      background: #222;
+    }
+  }
+}
+
+.social-section {
+  margin-top: 25px;
+  text-align: center;
+
+  .icons {
+    font-size: 28px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
+}
